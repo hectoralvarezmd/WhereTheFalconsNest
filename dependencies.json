@@ -1,0 +1,108 @@
+{
+  "site": {
+    "name": "Where the Falcons Nest",
+    "url": "https://aacadiz.com/",
+    "title": "Where the Falcons Nest",
+    "description": "Where the Falcons Nest by A. A. Cadiz — A 729-page epic science fantasy saga for curious readers ages 9–14 and parents seeking wholesome, screen-free fiction."
+  },
+  "amazon": {
+    "url": "https://www.amazon.com/dp/B0HQRFCH7Z"
+  },
+  "contact": {
+    "email": "aacadiz.author@gmail.com",
+    "subject": "Where the Falcons Nest"
+  },
+  "scroll": {
+    "transitionLockMs": 1200,
+    "touchSwipeThreshold": 40
+  },
+  "videos": {
+    "video-1": {
+      "src": "assets/videos/Frederick_and_Muffy.mp4",
+      "label": "Frederick and Muffy in the lab",
+      "poster": "assets/fotos/Frederick_and_Muffy.png"
+    },
+    "video-2": {
+      "src": "assets/videos/Muffy_and_William.mp4",
+      "label": "Muffy talking with William",
+      "poster": "assets/fotos/Muffy_and_William.png"
+    },
+    "video-3": {
+      "src": "assets/videos/Cameron_vs_Blackthorn.mp4",
+      "label": "Cameron the Great fighting General Blackthorn",
+      "poster": "assets/fotos/Cameron_vs_Blackthorn.png"
+    }
+  },
+  "copy": {
+    "header": {
+      "brand": "A. A. CADIZ",
+      "buyBook": "Get the Book",
+      "contactAuthor": "Contact Author"
+    },
+    "slide1": {
+      "eyebrow": "BOOK 1 OF THE FALCON WIELDERS SAGA · 100% CLEAN FICTION",
+      "title": "WHERE THE FALCONS NEST",
+      "tagline": "A 729-Page Epic Science Fantasy — Authored by a 14-Year-Old Prodigy for Curious Minds.",
+      "scrollEnter": "Explore the World",
+      "scrollArrow": "↓"
+    },
+    "slide2": {
+      "title": "A 25-Million-Year Secret War Awakes",
+      "teaser": "When 12-year-old William stumbles into Anto`niene, he is swept into an ancient secret conflict: 600-year-old winged falcon guardians holding the line against an ultra-advanced subterranean cat empire."
+    },
+    "slide3": {
+      "title": "Secret Intel & Singularity Math",
+      "replay": "Replay",
+      "fallback": "Video asset unavailable.",
+      "caption": "Watch Frederick the feline operative coordinate with Muffy—a superpowered terrier engineer who calculates singularity equations in their subterranean bunker."
+    },
+    "slide4": {
+      "title": "Courage, Loyalty & True Fellowship",
+      "replay": "Replay",
+      "caption": "Experience the heart of the saga: Watch Muffy showcase her latest secret invention to William—a glimpse into their brilliant teamwork, clever banter, and lab dynamic right before normal life interrupts."
+    },
+    "slide5": {
+      "title": "The Clash of Two Empires",
+      "replay": "Replay",
+      "caption": "Experience the clash that sparks the saga: Cameron the Great faces General Blackthorn in an epic battle of elemental magic and futuristic firepower—a pivotal test for the Falcon King just before William is taken."
+    },
+    "slide6": {
+      "title": "Where Elemental Magic Meets Quantum Physics",
+      "featureOne": {
+        "icon": "H",
+        "title": "Holo-Ikehu Energy",
+        "text": "Elemental spellcasting powered by kinetic energy and ancient runes."
+      },
+      "featureTwo": {
+        "icon": "Q",
+        "title": "Type IV Quantum Tech",
+        "text": "Kardashev-scale science: FTL travel, memory erasure, and temporal weapons."
+      },
+      "sealTitle": "100% Parent Peace-of-Mind Approved",
+      "sealText": "Wholesome, screen-free chapter book adventure with zero inappropriate content."
+    },
+    "slide7": {
+      "mark": "A",
+      "title": "Written by a 14-Year-Old Author & Future Scientist",
+      "story": "Alexander Alvarez Cadiz spent 5 years crafting Anto`niene—blending his passion for genetics, chemistry, and physics into a breathtaking 729-page adventure for young minds."
+    },
+    "slide8": {
+      "title": "Claim Your Copy & Enter the Realm of Anto`niene",
+      "buyPaperback": "Order Paperback on Amazon",
+      "contactAuthor": "Contact Author",
+      "copyright": "Copyright © 2026 A. A. Cadiz",
+      "backToTop": "Back to Top ↑"
+    },
+    "hud": {
+      "firstSlide": "01",
+      "totalSlides": "08"
+    },
+    "modal": {
+      "label": "CONNECT",
+      "close": "×",
+      "title": "Connect with Author A. A. Cadiz",
+      "text": "Have a question about the book, school readings, media interviews, or signed copies? Send Alexander a message.",
+      "button": "Send Message"
+    }
+  }
+}
