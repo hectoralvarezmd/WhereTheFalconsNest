@@ -37,7 +37,7 @@
     "header": {
       "brand": "A. A. CADIZ",
       "buyBook": "Get the Book",
-      "contactAuthor": "Contact Author"
+      "contactAuthor": "Read Sample"
     },
     "slide1": {
       "eyebrow": "BOOK 1 OF THE FALCON WIELDERS SAGA · 100% CLEAN FICTION",
@@ -87,8 +87,9 @@
       "story": "Alexander Alvarez Cadiz spent 5 years crafting Anto`niene—blending his passion for genetics, chemistry, and physics into a breathtaking 729-page adventure for young minds."
     },
     "slide8": {
-      "title": "Claim Your Copy & Enter the Realm of Anto`niene",
-      "buyPaperback": "Order Paperback on Amazon",
+      "title": "Where the Falcons Nest Saga Making Headlines",
+      "story": "Explore recent author interviews, watch featured media coverage, or connect directly with A. A. Cadiz for events and press inquiries.",
+      "buyPaperback": "Media Coverage",
       "contactAuthor": "Contact Author",
       "copyright": "Copyright © 2026 A. A. Cadiz",
       "backToTop": "Back to Top ↑"
@@ -103,6 +104,20 @@
       "title": "Connect with Author A. A. Cadiz",
       "text": "Have a question about the book, school readings, media interviews, or signed copies? Send Alexander a message.",
       "button": "Send Message"
+    },
+    "media_modal": {
+      "label": "MEDIA COVERAGE",
+      "close": "×",
+      "title": "Interviews",
+      "text": "Watch interviews and coverage featuring Where the Falcons Nest.",
+      "media": [
+        {
+          "title": "Telemundo Interview with A. A. Cadiz",
+          "url": "https://youtu.be/4ICKlXCYo6U",
+          "icon": "assets/fotos/icons_media/telemundo_logo.png",
+          "iconAlt": "Telemundo"
+        }
+      ]
     }
   }
 }

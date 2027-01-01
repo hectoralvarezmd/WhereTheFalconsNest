@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#050608">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="description" content="Where the Falcons Nest by A. A. Cadiz — A 729-page epic science fantasy saga for curious readers ages 9–14 and parents seeking wholesome, screen-free fiction.">
-  <link rel="canonical" href="https://wherethefalconsnest.com/">
+  <link rel="canonical" href="https://aacadiz.com/">
   <title>Where the Falcons Nest</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -20,9 +20,9 @@
       <a class="button button--gold button--small" href="https://www.amazon.com/dp/B0HQRFCH7Z" target="_blank" rel="noopener noreferrer" data-amazon-link>
         <span data-copy="header.buyBook">Get the Book</span>
       </a>
-      <button class="button button--outline button--small" type="button" data-open-contact>
-        <span data-copy="header.contactAuthor">Contact Author</span>
-      </button>
+      <a class="button button--outline button--small" href="https://read.amazon.com/sample/B0HQRFCH7Z?clientId=share" target="_blank" rel="noopener noreferrer">
+        <span data-copy="header.contactAuthor">Read Sample</span>
+      </a>
     </nav>
   </header>
 
@@ -177,11 +177,14 @@
     <!-- Slide 8: Finale -->
     <section class="slide-frame finale-slide" id="slide-8" data-slide="8" aria-labelledby="finale-title">
       <div class="finale-content content-panel">
-        <h2 id="finale-title" data-copy="slide8.title">Claim Your Copy &amp; Enter the Realm of Anto`niene</h2>
+        <h2 id="finale-title" data-copy="slide8.title">Where the Falcons Nest Saga Making Headlines</h2>
+        <p class="media-coverage" data-copy="slide8.story">
+          Explore recent author interviews, watch featured media coverage, or connect directly with A. A. Cadiz for events and press inquiries.
+        </p>
         <div class="finale-actions">
-          <a class="button button--gold button--large" href="https://www.amazon.com/dp/B0HQRFCH7Z" target="_blank" rel="noopener noreferrer" data-amazon-link>
-            <span data-copy="slide8.buyPaperback">Order Paperback on Amazon</span>
-          </a>
+          <button class="button button--gold button--large" type="button" data-open-media>
+            <span data-copy="slide8.buyPaperback">Media Coverage</span>
+          </button>
           <button class="button button--outline button--large" type="button" data-open-contact>
             <span data-copy="slide8.contactAuthor">Contact Author</span>
           </button>
@@ -195,11 +198,14 @@
   </main>
 
   <!-- Persistent slide counter -->
-  <aside class="slide-counter" aria-live="polite" aria-label="Active slide">
-    <span id="current-slide" data-copy="hud.firstSlide">01</span>
-    <span aria-hidden="true">/</span>
-    <span data-copy="hud.totalSlides">08</span>
-  </aside>
+  <details class="slide-counter" aria-live="polite" aria-label="Active slide and slide navigator">
+    <summary>
+      <span id="current-slide" data-copy="hud.firstSlide">01</span>
+      <span aria-hidden="true">/</span>
+      <span data-copy="hud.totalSlides">08</span>
+    </summary>
+    <div class="slide-jump-menu" id="slide-jump-menu" role="group" aria-label="Jump to slide"></div>
+  </details>
 
   <!-- Contact modal -->
   <dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-title">
@@ -211,6 +217,22 @@
       <a class="button button--gold modal-email" href="mailto:aacadiz.author@gmail.com?subject=Where%20the%20Falcons%20Nest">
         <span data-copy="modal.button">Send Message</span>
       </a>
+    </form>
+  </dialog>
+
+  <!-- Media coverage modal -->
+  <dialog class="contact-modal media-modal" id="media-modal" aria-labelledby="media-title">
+    <form method="dialog" class="modal-card">
+      <button class="modal-close" type="submit" value="close" aria-label="Close media coverage dialog" data-copy="media_modal.close">×</button>
+      <p class="modal-label" data-copy="media_modal.label">MEDIA COVERAGE</p>
+      <h2 id="media-title" data-copy="media_modal.title">Interviews</h2>
+      <p data-copy="media_modal.text">Watch interviews and coverage featuring Where the Falcons Nest.</p>
+      <div class="media-links" id="media-links">
+        <a class="media-item" href="https://youtu.be/4ICKlXCYo6U" target="_blank" rel="noopener noreferrer">
+          <img class="media-item__icon" src="assets/fotos/icons_media/telemundo_logo.png" alt="Telemundo">
+          <span class="media-item__title">Telemundo Interview with A. A. Cadiz</span>
+        </a>
+      </div>
     </form>
   </dialog>
 

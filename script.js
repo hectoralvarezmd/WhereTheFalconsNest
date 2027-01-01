@@ -24,6 +24,36 @@ document.addEventListener("DOMContentLoaded", () => {
       if (value !== undefined) element.textContent = value;
     });
 
+    const mediaLinks = document.getElementById("media-links");
+    const mediaItems = dependencies.copy?.media_modal?.media;
+    if (mediaLinks && Array.isArray(mediaItems)) {
+      mediaLinks.replaceChildren();
+
+      mediaItems.forEach((item) => {
+        if (!item?.title || !item?.url) return;
+
+        const link = document.createElement("a");
+        link.className = "media-item";
+        link.href = item.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        if (item.icon) {
+          const icon = document.createElement("img");
+          icon.className = "media-item__icon";
+          icon.src = item.icon;
+          icon.alt = item.iconAlt || "";
+          link.append(icon);
+        }
+
+        const title = document.createElement("span");
+        title.className = "media-item__title";
+        title.textContent = item.title;
+        link.append(title);
+        mediaLinks.append(link);
+      });
+    }
+
     document.querySelectorAll("[data-amazon-link]").forEach((link) => {
       if (dependencies.amazon?.url) link.href = dependencies.amazon.url;
     });
@@ -112,7 +142,6 @@ document.addEventListener("DOMContentLoaded", () => {
         const slideNumber = entry.target.dataset.slide;
         if (slideNumber) {
           currentSlideText.textContent = slideNumber.padStart(2, "0");
-          slideCounter?.classList.toggle("is-finale", slideNumber === String(slides.length));
           targetIndex = Number(slideNumber) - 1;
         }
       });
@@ -318,6 +347,32 @@ document.addEventListener("DOMContentLoaded", () => {
     }, dependencies.scroll?.transitionLockMs || 1200);
   };
 
+  const slideJumpMenu = document.getElementById("slide-jump-menu");
+  slides.forEach((slide, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "slide-jump-button";
+    button.textContent = `Slide ${String(index + 1).padStart(2, "0")}`;
+    button.addEventListener("click", () => {
+      slideCounter.open = false;
+      transitionTo(index);
+    });
+    slideJumpMenu?.append(button);
+  });
+
+  document.addEventListener("click", (event) => {
+    if (slideCounter?.open && !slideCounter.contains(event.target)) {
+      slideCounter.open = false;
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && slideCounter?.open) {
+      slideCounter.open = false;
+      slideCounter.querySelector("summary")?.focus();
+    }
+  });
+
   scrollContainer.addEventListener("wheel", (event) => {
     event.preventDefault();
     if (event.deltaY === 0 || document.querySelector("dialog[open]")) return;
@@ -406,6 +461,25 @@ document.addEventListener("DOMContentLoaded", () => {
     contactModal.addEventListener("click", (event) => {
       if (event.target === contactModal) {
         contactModal.close();
+      }
+    });
+  }
+
+  // Media coverage modal behavior.
+  const mediaModal = document.getElementById("media-modal");
+
+  document.querySelectorAll("[data-open-media]").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (typeof mediaModal?.showModal === "function") {
+        mediaModal.showModal();
+      }
+    });
+  });
+
+  if (mediaModal) {
+    mediaModal.addEventListener("click", (event) => {
+      if (event.target === mediaModal) {
+        mediaModal.close();
       }
     });
   }
